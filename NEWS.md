@@ -1,11 +1,12 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-11-29 at 07:16 +07***
+*Last updated: **2026-11-29 at 15:24 +07***
 
 ---
 
 ## ⚠️ Errors
 
+• FIT: Failed to load FIT news
 • Exam Announcements: Failed to load exam announcements
 
 ## APCS
@@ -100,25 +101,7 @@
 
 ## FIT
 
-• **27-11-2026**: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](Default.aspx?tabid=292&newsid=17696)
-
-• **26-11-2026**: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17695)
-
-• **26-11-2026**: [Danh sách sinh viên tham gia Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](Default.aspx?tabid=292&newsid=17694)
-
-• **25-11-2026**: [Đăng ký tham gia Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](Default.aspx?tabid=292&newsid=17685)
-
-• **23-11-2026**: [Đăng ký tham dự Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](Default.aspx?tabid=292&newsid=17683)
-
-• **20-11-2026**: [Thông báo lịch thi lớp bổ túc kiến thức ngành Khoa học máy tính, Hệ thống thông tin, Trí tuệ nhân tạo khoá tháng 8/2026](Default.aspx?tabid=292&newsid=17686)
-
-• **19-11-2026**: [Đăng ký tham gia Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17680)
-
-• **19-11-2026**: [Chúc mừng nhóm Sinh viên APCS có công bố trên Hội nghị uy tín rank B và nhận được giải thưởng Best Paper Runner-up Award của PRICAI năm 2026](Default.aspx?tabid=292&newsid=17679)
-
-• **19-11-2026**: [Đào tạo AI: Xây dựng tư duy để làm chủ công nghệ](Default.aspx?tabid=292&newsid=17677)
-
-• **19-11-2026**: [Tổng kết Buổi giới thiệu về các chương trình học bổng trường Đại học Quốc gia Seoul (Hàn Quốc) dành cho Sinh viên Việt Nam](Default.aspx?tabid=292&newsid=17676)
+*Failed to load FIT news*
 
 ## Student Information
 
