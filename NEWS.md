@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-01 at 16:48 +07***
+*Last updated: **2026-12-02 at 14:39 +07***
 
 ---
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **1-12-2026**: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](Default.aspx?tabid=292&newsid=17701)
+
 • **27-11-2026**: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](Default.aspx?tabid=292&newsid=17696)
 
 • **26-11-2026**: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17695)
@@ -117,8 +119,6 @@
 • **19-11-2026**: [Chúc mừng nhóm Sinh viên APCS có công bố trên Hội nghị uy tín rank B và nhận được giải thưởng Best Paper Runner-up Award của PRICAI năm 2026](Default.aspx?tabid=292&newsid=17679)
 
 • **19-11-2026**: [Đào tạo AI: Xây dựng tư duy để làm chủ công nghệ](Default.aspx?tabid=292&newsid=17677)
-
-• **19-11-2026**: [Tổng kết Buổi giới thiệu về các chương trình học bổng trường Đại học Quốc gia Seoul (Hàn Quốc) dành cho Sinh viên Việt Nam](Default.aspx?tabid=292&newsid=17676)
 
 ## Student Information
 
