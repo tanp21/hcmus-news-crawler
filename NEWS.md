@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-02 at 14:39 +07***
+*Last updated: **2026-12-03 at 16:57 +07***
 
 ---
 
@@ -100,6 +100,10 @@
 
 ## FIT
 
+• **3-12-2026**: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17704)
+
+• **3-12-2026**: [Tổ chức khóa đào tạo ngắn hạn “Agentic AI Engineering for Software Systems” (Khóa rút gọn)](Default.aspx?tabid=292&newsid=17703)
+
 • **1-12-2026**: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](Default.aspx?tabid=292&newsid=17701)
 
 • **27-11-2026**: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](Default.aspx?tabid=292&newsid=17696)
@@ -116,11 +120,9 @@
 
 • **19-11-2026**: [Đăng ký tham gia Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17680)
 
-• **19-11-2026**: [Chúc mừng nhóm Sinh viên APCS có công bố trên Hội nghị uy tín rank B và nhận được giải thưởng Best Paper Runner-up Award của PRICAI năm 2026](Default.aspx?tabid=292&newsid=17679)
-
-• **19-11-2026**: [Đào tạo AI: Xây dựng tư duy để làm chủ công nghệ](Default.aspx?tabid=292&newsid=17677)
-
 ## Student Information
+
+• **02/12/2026**: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
 
 • **26/11/2026**: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
 
@@ -139,8 +141,6 @@
 • **11/11/2026**: [Quy chế đào tạo trình độ đại học năm 2026](https://hcmus.edu.vn/quy-che-dao-tao-trinh-do-dai-hoc-nam-2026/)
 
 • **10/11/2026**: [Thông báo kết quả chính thức học bổng khuyến khích học tập HK2/2025-2026 (Chương trình Chuẩn)](https://hcmus.edu.vn/thong-bao-ket-qua-chinh-thuc-hoc-bong-khuyen-khich-hoc-tap-hk2-2025-2026-chuong-trinh-chuan/)
-
-• **08/11/2026**: [KHAI MẠC CHUỖI HOẠT ĐỘNG HỘI NGHỊ KHOA HỌC LẦN THỨ 15](https://hcmus.edu.vn/khai-mac-chuoi-hoat-dong-hoi-nghi-khoa-hoc-lan-thu-15/)
 
 ## Exam Announcements
 
