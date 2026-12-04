@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-03 at 16:57 +07***
+*Last updated: **2026-12-04 at 14:04 +07***
 
 ---
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **4-12-2026**: [🌼 12 năm đồng hành cùng Vietnam Education Fund - Tiếp sức ước mơ sinh viên khoa Công nghệ thông tin](Default.aspx?tabid=292&newsid=17705)
+
 • **3-12-2026**: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17704)
 
 • **3-12-2026**: [Tổ chức khóa đào tạo ngắn hạn “Agentic AI Engineering for Software Systems” (Khóa rút gọn)](Default.aspx?tabid=292&newsid=17703)
@@ -117,8 +119,6 @@
 • **23-11-2026**: [Đăng ký tham dự Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](Default.aspx?tabid=292&newsid=17683)
 
 • **20-11-2026**: [Thông báo lịch thi lớp bổ túc kiến thức ngành Khoa học máy tính, Hệ thống thông tin, Trí tuệ nhân tạo khoá tháng 8/2026](Default.aspx?tabid=292&newsid=17686)
-
-• **19-11-2026**: [Đăng ký tham gia Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17680)
 
 ## Student Information
 
