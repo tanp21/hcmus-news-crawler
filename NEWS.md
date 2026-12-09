@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-09 at 09:20 +07***
+*Last updated: **2026-12-09 at 23:06 +07***
 
 ---
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **9-12-2026**: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17713)
+
 • **4-12-2026**: [🌼 12 năm đồng hành cùng Vietnam Education Fund - Tiếp sức ước mơ sinh viên khoa Công nghệ thông tin](Default.aspx?tabid=292&newsid=17705)
 
 • **3-12-2026**: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17704)
@@ -118,9 +120,9 @@
 
 • **23-11-2026**: [Đăng ký tham dự Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](Default.aspx?tabid=292&newsid=17683)
 
-• **20-11-2026**: [Thông báo lịch thi lớp bổ túc kiến thức ngành Khoa học máy tính, Hệ thống thông tin, Trí tuệ nhân tạo khoá tháng 8/2026](Default.aspx?tabid=292&newsid=17686)
-
 ## Student Information
+
+• **09/12/2026**: [Hướng dẫn áp dụng Quy chế đào tạo đại học năm 2026 đối với sinh viên Khóa 2025 về trước](https://hcmus.edu.vn/huong-dan-ap-dung-quy-che-dao-tao-dai-hoc-nam-2026-doi-voi-sinh-vien-khoa-2025-ve-truoc/)
 
 • **07/12/2026**: [Thông báo nộp đơn xét Hoàn tất chương trình đợt tháng 12 năm 2026](https://hcmus.edu.vn/thong-bao-nop-don-xet-hoan-tat-chuong-trinh-dot-thang-12-nam-2026/)
 
@@ -139,8 +141,6 @@
 • **13/11/2026**: [Thông báo kiểm tra và cập nhật thông tin Căn cước công dân đối với sinh viên đã được công bố danh sách tốt nghiệp tháng 9 năm 2026](https://hcmus.edu.vn/thong-bao-kiem-tra-va-cap-nhat-thong-tin-can-cuoc-cong-dan-doi-voi-sinh-vien-da-duoc-cong-bo-danh-sach-tot-nghiep-thang-9-nam-2026/)
 
 • **12/11/2026**: [Thông báo nghỉ học ngày văn hóa Việt Nam 24/11/2026](https://hcmus.edu.vn/thong-bao-nghi-hoc-ngay-van-hoa-viet-nam-24-11-2026/)
-
-• **12/11/2026**: [Quyết định 50/2026/QĐ-TTg của Thủ tướng về tín dụng đối với học sinh, sinh viên](https://hcmus.edu.vn/quyet-dinh-50-2026-qd-ttg-cua-thu-tuong-ve-tin-dung-doi-voi-hoc-sinh-sinh-vien/)
 
 ## Exam Announcements
 
