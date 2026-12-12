@@ -1,11 +1,12 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-11 at 21:14 +07***
+*Last updated: **2026-12-12 at 14:28 +07***
 
 ---
 
 ## ⚠️ Errors
 
+• Student Information: Failed to load HCMUS news
 • Exam Announcements: Failed to load exam announcements
 
 ## APCS
@@ -122,25 +123,7 @@
 
 ## Student Information
 
-• **11/12/2026**: [Chương trình đào tạo Khóa 2026 (chương trình Tiên tiến và Tăng cường tiếng Anh)](https://hcmus.edu.vn/chuong-trinh-dao-tao-khoa-2026-chuong-trinh-tang-cuong-tieng-anh/)
-
-• **10/12/2026**: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://hcmus.edu.vn/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an/)
-
-• **10/12/2026**: [THÔNG BÁO LỄ TRAO GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-le-trao-giai-thuong-le-van-thoi-2026/)
-
-• **09/12/2026**: [Hướng dẫn áp dụng Quy chế đào tạo đại học năm 2026 đối với sinh viên Khóa 2025 về trước](https://hcmus.edu.vn/huong-dan-ap-dung-quy-che-dao-tao-dai-hoc-nam-2026-doi-voi-sinh-vien-khoa-2025-ve-truoc/)
-
-• **07/12/2026**: [Thông báo nộp đơn xét Hoàn tất chương trình đợt tháng 12 năm 2026](https://hcmus.edu.vn/thong-bao-nop-don-xet-hoan-tat-chuong-trinh-dot-thang-12-nam-2026/)
-
-• **03/12/2026**: [THÔNG BÁO KẾT QUẢ GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-ket-qua-giai-thuong-le-van-thoi-2026/)
-
-• **02/12/2026**: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
-
-• **26/11/2026**: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
-
-• **19/11/2026**: [Thông báo chuyển tiền Học bổng khuyến khích HK2/2025-2026 dành cho sinh viên Đại học Chính quy (Chương trình Chuẩn)](https://hcmus.edu.vn/thong-bao-chuyen-tien-hoc-bong-khuyen-khich-hk2-2025-2026-danh-cho-sinh-vien-dai-hoc-chinh-quy-chuong-trinh-chuan/)
-
-• **18/11/2026**: [Thông báo đánh giá môn học dành cho sinh viên chương trình đề án](https://hcmus.edu.vn/thong-bao-danh-gia-mon-hoc-danh-cho-sinh-vien-chuong-trinh-de-an/)
+*Failed to load HCMUS news*
 
 ## Exam Announcements
 
