@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-14 at 11:12 +07***
+*Last updated: **2026-12-15 at 05:05 +07***
 
 ---
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **14-12-2026**: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](Default.aspx?tabid=292&newsid=17719)
+
 • **11-12-2026**: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17717)
 
 • **9-12-2026**: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17713)
@@ -117,8 +119,6 @@
 • **26-11-2026**: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17695)
 
 • **26-11-2026**: [Danh sách sinh viên tham gia Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](Default.aspx?tabid=292&newsid=17694)
-
-• **25-11-2026**: [Đăng ký tham gia Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](Default.aspx?tabid=292&newsid=17685)
 
 ## Student Information
 
