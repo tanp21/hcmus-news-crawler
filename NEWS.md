@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-15 at 05:05 +07***
+*Last updated: **2026-12-15 at 23:29 +07***
 
 ---
 
@@ -34,6 +34,10 @@
 
 ### Academic Affairs
 
+• **15/12/2026**: [[CTĐA] Thông báo đăng ký học phần HK2/2026-2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-dang-ky-hoc-phan-hk2-2026-2027/)
+
+• **15/12/2026**: [[CTĐA] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp bảo vệ tháng 07/2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-bao-ve-thang-07-2027/)
+
 • **19/11/2026**: [Thông báo điều kiện đăng ký thực hiện đề tài tốt nghiệp (Khóa luận tốt nghiệp, Thực tập tốt nghiệp, Thực tập dự án tốt nghiệp) từ HK1/2627](https://www.ctda.hcmus.edu.vn/vi/2026/11/thong-bao-v-v-dieu-kien-dang-ky-thuc-hien-de-tai-tot-nghiep-khoa-luan-tot-nghiep-thuc-tap-tot-nghiep-thuc-tap-du-an-tot-nghiep-tu-hk1-2627/)
 
 • **11/11/2026**: [[CTĐA] Thông báo đăng ký thực hiện đề tài tốt nghiệp (bảo vệ tháng 07/2027) trên hệ thống Khoa](https://www.ctda.hcmus.edu.vn/vi/2026/11/ctda-thong-bao-dang-ky-thuc-hien-de-tai-tot-nghiep-bao-ve-thang-07-2027/)
@@ -49,10 +53,6 @@
 • **25/09/2026**: [Thông báo phúc khảo HK3/2526](https://www.ctda.hcmus.edu.vn/vi/2026/09/thong-bao-phuc-khao-hk3-2526/)
 
 • **15/09/2026**: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
-
-• **08/09/2026**: [[CTĐA] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2022 (bảo vệ tháng 04/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-khoa-2022-bao-ve-thang-04-2027/)
-
-• **08/09/2026**: [[CTĐA] Thông báo nộp file đề tài tốt nghiệp KLTN/ TTTN SAU bảo vệ khóa 2022 (bảo vệ tháng 08/2026)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-thong-bao-nop-file-de-tai-tot-nghiep-sau-bao-ve-khoa-2022-dot-1-bao-ve-thang-08-2026/)
 
 ### Student Support
 
@@ -100,6 +100,10 @@
 
 ## FIT
 
+• **15-12-2026**: [Tổng kết Seminar học thuật Câu lạc bộ Nghiên cứu khoa học Tháng 12 năm 2026](Default.aspx?tabid=292&newsid=17722)
+
+• **15-12-2026**: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](Default.aspx?tabid=292&newsid=17720)
+
 • **14-12-2026**: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](Default.aspx?tabid=292&newsid=17719)
 
 • **11-12-2026**: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17717)
@@ -116,11 +120,11 @@
 
 • **27-11-2026**: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](Default.aspx?tabid=292&newsid=17696)
 
-• **26-11-2026**: [Tổng kết Seminar How do classifiers interact? Exact attribution for plurality-voting ensembles](Default.aspx?tabid=292&newsid=17695)
-
-• **26-11-2026**: [Danh sách sinh viên tham gia Hội thảo “Từ giảng đường đến doanh nghiệp: Góc nhìn thực tế qua các dự án công nghệ thông tin"](Default.aspx?tabid=292&newsid=17694)
-
 ## Student Information
+
+• **15/12/2026**: [MỨC THU HỌC PHÍ CÁC CHƯƠNG TRÌNH NĂM HỌC 2026-2027](https://hcmus.edu.vn/muc-thu-hoc-phi-cac-chuong-trinh-nam-hoc-2026-2027/)
+
+• **15/12/2026**: [Tra cứu kết quả xét tốt nghiệp đợt 4 (tháng 12/2026)](https://hcmus.edu.vn/tra-cuu-ket-qua-xet-tot-nghiep-dot-4-thang-12-2026/)
 
 • **11/12/2026**: [Chương trình đào tạo Khóa 2026 (chương trình Tiên tiến và Tăng cường tiếng Anh)](https://hcmus.edu.vn/chuong-trinh-dao-tao-khoa-2026-chuong-trinh-tang-cuong-tieng-anh/)
 
@@ -137,10 +141,6 @@
 • **02/12/2026**: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
 
 • **26/11/2026**: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
-
-• **19/11/2026**: [Thông báo chuyển tiền Học bổng khuyến khích HK2/2025-2026 dành cho sinh viên Đại học Chính quy (Chương trình Chuẩn)](https://hcmus.edu.vn/thong-bao-chuyen-tien-hoc-bong-khuyen-khich-hk2-2025-2026-danh-cho-sinh-vien-dai-hoc-chinh-quy-chuong-trinh-chuan/)
-
-• **18/11/2026**: [Thông báo đánh giá môn học dành cho sinh viên chương trình đề án](https://hcmus.edu.vn/thong-bao-danh-gia-mon-hoc-danh-cho-sinh-vien-chuong-trinh-de-an/)
 
 ## Exam Announcements
 
