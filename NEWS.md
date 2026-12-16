@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-15 at 23:29 +07***
+*Last updated: **2026-12-16 at 14:54 +07***
 
 ---
 
@@ -34,6 +34,8 @@
 
 ### Academic Affairs
 
+• **16/12/2026**: [[CTĐA] Lịch thi chi tiết cuối kỳ HK1/2627](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-lich-thi-chi-tiet-cuoi-ky-hk1-2627/)
+
 • **15/12/2026**: [[CTĐA] Thông báo đăng ký học phần HK2/2026-2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-dang-ky-hoc-phan-hk2-2026-2027/)
 
 • **15/12/2026**: [[CTĐA] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp bảo vệ tháng 07/2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-nop-don-dang-ky-thuc-hien-de-tai-tot-nghiep-bao-ve-thang-07-2027/)
@@ -51,8 +53,6 @@
 • **28/09/2026**: [[CTĐA] – DSSV chính thức thực hiện đề tài tốt nghiệp Khóa 2022 (bảo vệ 04/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-dssv-chinh-thuc-thuc-hien-de-tai-tot-nghiep-khoa-2022-bao-ve-04-2027/)
 
 • **25/09/2026**: [Thông báo phúc khảo HK3/2526](https://www.ctda.hcmus.edu.vn/vi/2026/09/thong-bao-phuc-khao-hk3-2526/)
-
-• **15/09/2026**: [[CTĐA] Kế hoạch mở học phần năm học 2026-2027 (dự kiến)](https://www.ctda.hcmus.edu.vn/vi/2026/09/ctda-ke-hoach-mo-hoc-phan-nam-hoc-2025-2026-du-kien-2/)
 
 ### Student Support
 
