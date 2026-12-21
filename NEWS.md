@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-21 at 11:43 +07***
+*Last updated: **2026-12-21 at 19:44 +07***
 
 ---
 
@@ -100,6 +100,10 @@
 
 ## FIT
 
+• **21-12-2026**: [[CQ] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 1 (bảo vệ tháng 3/2027)](Default.aspx?tabid=292&newsid=17731)
+
+• **21-12-2026**: [V/v nộp báo cáo luận văn/đồ án tại thư viện và nộp hồ sơ xét tốt nghiệp đối với các HVCH đã bảo vệ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17730)
+
 • **21-12-2026**: [Thời khóa biểu có phòng các lớp Học phần 1 Khóa 36/2026 - bắt đầu học 21/12/2026](Default.aspx?tabid=292&newsid=17728)
 
 • **15-12-2026**: [Tổng kết Seminar học thuật Câu lạc bộ Nghiên cứu khoa học Tháng 12 năm 2026](Default.aspx?tabid=292&newsid=17722)
@@ -116,11 +120,9 @@
 
 • **3-12-2026**: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17704)
 
-• **3-12-2026**: [Tổ chức khóa đào tạo ngắn hạn “Agentic AI Engineering for Software Systems” (Khóa rút gọn)](Default.aspx?tabid=292&newsid=17703)
-
-• **1-12-2026**: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](Default.aspx?tabid=292&newsid=17701)
-
 ## Student Information
+
+• **21/12/2026**: [Thông báo kết quả học bổng sinh viên các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược năm học 2026-2027 theo Nghị định 179/2026/NĐ-CP](https://hcmus.edu.vn/thong-bao-ket-qua-xet-duyet-hoc-bong-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-ky-thuat-then-chot-va-cong-nghe-chien-luoc-nam-hoc-2026-2027-theo-nghi-dinh-179-2026-nd-cp/)
 
 • **15/12/2026**: [MỨC THU HỌC PHÍ CÁC CHƯƠNG TRÌNH NĂM HỌC 2026-2027](https://hcmus.edu.vn/muc-thu-hoc-phi-cac-chuong-trinh-nam-hoc-2026-2027/)
 
@@ -130,7 +132,7 @@
 
 • **10/12/2026**: [Thông báo kết quả dự kiến học bổng khuyến khích HK3/2025-2026 (Chương trình Đề án)](https://hcmus.edu.vn/thong-bao-ket-qua-du-kien-hoc-bong-khuyen-khich-hk3-2025-2026-chuong-trinh-de-an/)
 
-• **10/12/2026**: [THÔNG BÁO LỄ TRAO GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-le-trao-giai-thuong-le-van-thoi-2026/)
+• **10/12/2026**: [THÔNG BÁO VV ĐỀ XUẤT NHIỆM VỤ PHÁT TRIỂN CÔNG NGHỆ CHIẾN LƯỢC TẠI THÀNH PHỐ ĐỒNG NAI](https://hcmus.edu.vn/thong-bao-le-trao-giai-thuong-le-van-thoi-2026/)
 
 • **09/12/2026**: [Hướng dẫn áp dụng Quy chế đào tạo đại học năm 2026 đối với sinh viên Khóa 2025 về trước](https://hcmus.edu.vn/huong-dan-ap-dung-quy-che-dao-tao-dai-hoc-nam-2026-doi-voi-sinh-vien-khoa-2025-ve-truoc/)
 
@@ -139,8 +141,6 @@
 • **03/12/2026**: [THÔNG BÁO KẾT QUẢ GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-ket-qua-giai-thuong-le-van-thoi-2026/)
 
 • **02/12/2026**: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
-
-• **26/11/2026**: [Thông báo đăng ký học phần học kỳ 2 năm học 2026-2027 – Chương trình Chất lượng cao, Tăng cường tiếng Anh và Việt – Pháp](https://hcmus.edu.vn/thong-bao-dang-ky-hoc-phan-hoc-ky-2-nam-hoc-2026-2027-chuong-trinh-chat-luong-cao-tang-cuong-tieng-anh-va-viet-phap/)
 
 ## Exam Announcements
 
