@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-21 at 06:14 +07***
+*Last updated: **2026-12-21 at 11:43 +07***
 
 ---
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **21-12-2026**: [Thời khóa biểu có phòng các lớp Học phần 1 Khóa 36/2026 - bắt đầu học 21/12/2026](Default.aspx?tabid=292&newsid=17728)
+
 • **15-12-2026**: [Tổng kết Seminar học thuật Câu lạc bộ Nghiên cứu khoa học Tháng 12 năm 2026](Default.aspx?tabid=292&newsid=17722)
 
 • **15-12-2026**: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](Default.aspx?tabid=292&newsid=17720)
@@ -117,8 +119,6 @@
 • **3-12-2026**: [Tổ chức khóa đào tạo ngắn hạn “Agentic AI Engineering for Software Systems” (Khóa rút gọn)](Default.aspx?tabid=292&newsid=17703)
 
 • **1-12-2026**: [Tổng kết Buổi giới thiệu Học bổng Thạc sỹ và Nghiên cứu sinh Fulbright năm học 2028-2029](Default.aspx?tabid=292&newsid=17701)
-
-• **27-11-2026**: [Mời tham dự buổi bảo vệ LATS cấp CSĐT của NCS Hồ Thị Thanh Tuyến (14g00, 07/12/2026, Phòng F102)](Default.aspx?tabid=292&newsid=17696)
 
 ## Student Information
 
