@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-23 at 06:44 +07***
+*Last updated: **2026-12-23 at 12:21 +07***
 
 ---
 
@@ -34,6 +34,8 @@
 
 ### Academic Affairs
 
+• **23/12/2026**: [[CTĐA] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp (đợt bảo vệ 07/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-dang-ky-nguyen-vong-ho-tro-de-tai-tot-nghiep-dot-bao-ve-07-2027/)
+
 • **18/12/2026**: [[CTĐA] Thông báo seminar định hướng đề tài nghiên cứu khoa học cho sinh viên](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-seminar-dinh-huong-de-tai-nghien-cuu-khoa-hoc-cho-sinh-vien/)
 
 • **17/12/2026**: [[CTĐA] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp đợt bảo vệ tháng 03/2027](https://www.ctda.hcmus.edu.vn/vi/2026/12/ctda-thong-bao-nop-bao-cao-tien-do-thuc-hien-de-tai-tot-nghiep-dot-bao-ve-thang-03-2027/)
@@ -51,8 +53,6 @@
 • **19/10/2026**: [Thông báo về việc thay đổi địa chỉ email tiếp nhận và hỗ trợ các vấn đề liên quan đến đề tài tốt nghiệp](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-ve-viec-thay-doi-dia-chi-email-tiep-nhan-va-ho-tro-cac-van-de-lien-quan-den-de-tai-tot-nghiep/)
 
 • **19/10/2026**: [[CTĐA] Thông báo nộp đề cương đề tài tốt nghiệp Khóa 2022 (bảo vệ tháng 03/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/10/ctda-thong-bao-nop-de-cuong-de-tai-tot-nghiep-khoa-2023-bao-ve-thang-03-2027/)
-
-• **16/10/2026**: [Thông báo đăng ký học phần Khóa luận, Thực tập và Thực tập dự án tốt nghiệp (bảo vệ 07-08/2027)](https://www.ctda.hcmus.edu.vn/vi/2026/10/thong-bao-dang-ky-hoc-phan-khoa-luan-thuc-tap-va-thuc-tap-du-an-tot-nghiep-dot-2-nam-2026-bao-ve-07-08-2027/)
 
 ### Student Support
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **23-12-2026**: [[CQ] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp ( đợt bảo vệ 07 và 08/2027)](Default.aspx?tabid=292&newsid=17732)
+
 • **21-12-2026**: [[CQ] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 1 (bảo vệ tháng 3/2027)](Default.aspx?tabid=292&newsid=17731)
 
 • **21-12-2026**: [V/v nộp báo cáo luận văn/đồ án tại thư viện và nộp hồ sơ xét tốt nghiệp đối với các HVCH đã bảo vệ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17730)
@@ -117,8 +119,6 @@
 • **9-12-2026**: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17713)
 
 • **4-12-2026**: [🌼 12 năm đồng hành cùng Vietnam Education Fund - Tiếp sức ước mơ sinh viên khoa Công nghệ thông tin](Default.aspx?tabid=292&newsid=17705)
-
-• **3-12-2026**: [Đăng ký tham tham công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17704)
 
 ## Student Information
 
