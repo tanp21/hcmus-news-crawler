@@ -1,11 +1,12 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-27 at 07:25 +07***
+*Last updated: **2026-12-27 at 13:55 +07***
 
 ---
 
 ## ⚠️ Errors
 
+• FIT: Failed to load FIT news
 • Exam Announcements: Failed to load exam announcements
 
 ## APCS
@@ -100,27 +101,11 @@
 
 ## FIT
 
-• **23-12-2026**: [[CQ] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp ( đợt bảo vệ 07 và 08/2027)](Default.aspx?tabid=292&newsid=17732)
-
-• **21-12-2026**: [[CQ] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 1 (bảo vệ tháng 3/2027)](Default.aspx?tabid=292&newsid=17731)
-
-• **21-12-2026**: [V/v nộp báo cáo luận văn/đồ án tại thư viện và nộp hồ sơ xét tốt nghiệp đối với các HVCH đã bảo vệ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17730)
-
-• **21-12-2026**: [Thời khóa biểu có phòng các lớp Học phần 1 Khóa 36/2026 - bắt đầu học 21/12/2026](Default.aspx?tabid=292&newsid=17728)
-
-• **15-12-2026**: [Tổng kết Seminar học thuật Câu lạc bộ Nghiên cứu khoa học Tháng 12 năm 2026](Default.aspx?tabid=292&newsid=17722)
-
-• **15-12-2026**: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](Default.aspx?tabid=292&newsid=17720)
-
-• **14-12-2026**: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](Default.aspx?tabid=292&newsid=17719)
-
-• **11-12-2026**: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17717)
-
-• **9-12-2026**: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17713)
-
-• **4-12-2026**: [🌼 12 năm đồng hành cùng Vietnam Education Fund - Tiếp sức ước mơ sinh viên khoa Công nghệ thông tin](Default.aspx?tabid=292&newsid=17705)
+*Failed to load FIT news*
 
 ## Student Information
+
+• **27/12/2026**: [Thông báo nghỉ Tết Dương lịch năm 2027 đối với sinh viên trình độ đại học hệ chính quy](https://hcmus.edu.vn/thong-bao-nghi-tet-duong-lich-nam-2027-doi-voi-sinh-vien-trinh-do-dai-hoc-he-chinh-quy/)
 
 • **21/12/2026**: [Thông báo kết quả học bổng sinh viên các ngành khoa học cơ bản, kỹ thuật then chốt và công nghệ chiến lược năm học 2026-2027 theo Nghị định 179/2026/NĐ-CP](https://hcmus.edu.vn/thong-bao-ket-qua-xet-duyet-hoc-bong-cho-sinh-vien-cac-nganh-khoa-hoc-co-ban-ky-thuat-then-chot-va-cong-nghe-chien-luoc-nam-hoc-2026-2027-theo-nghi-dinh-179-2026-nd-cp/)
 
@@ -139,8 +124,6 @@
 • **07/12/2026**: [Thông báo nộp đơn xét Hoàn tất chương trình đợt tháng 12 năm 2026](https://hcmus.edu.vn/thong-bao-nop-don-xet-hoan-tat-chuong-trinh-dot-thang-12-nam-2026/)
 
 • **03/12/2026**: [THÔNG BÁO KẾT QUẢ GIẢI THƯỞNG LÊ VĂN THỚI 2026](https://hcmus.edu.vn/thong-bao-ket-qua-giai-thuong-le-van-thoi-2026/)
-
-• **02/12/2026**: [Thông báo nhận hình Lễ Trao Bằng tốt nghiệp Cử nhân Khoa học Đợt 2 năm 2026 do Trường tổ chức ngày 21/11 và 26/11/2026](https://hcmus.edu.vn/thong-bao-nhan-hinh-le-trao-bang-tot-nghiep-cu-nhan-khoa-hoc-dot-2-nam-2026-do-truong-to-chuc-ngay-21-11-va-26-11-2026/)
 
 ## Exam Announcements
 
