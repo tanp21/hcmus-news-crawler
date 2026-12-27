@@ -1,12 +1,11 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-27 at 13:55 +07***
+*Last updated: **2026-12-27 at 21:17 +07***
 
 ---
 
 ## ⚠️ Errors
 
-• FIT: Failed to load FIT news
 • Exam Announcements: Failed to load exam announcements
 
 ## APCS
@@ -101,7 +100,25 @@
 
 ## FIT
 
-*Failed to load FIT news*
+• **27-12-2026**: [Khoa Công nghệ thông tin tuyển dụng vị trí Chuyên viên](Default.aspx?tabid=292&newsid=17735)
+
+• **23-12-2026**: [[CQ] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp ( đợt bảo vệ 07 và 08/2027)](Default.aspx?tabid=292&newsid=17732)
+
+• **21-12-2026**: [[CQ] Thông báo nộp báo cáo tiến độ thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 1 (bảo vệ tháng 3/2027)](Default.aspx?tabid=292&newsid=17731)
+
+• **21-12-2026**: [V/v nộp báo cáo luận văn/đồ án tại thư viện và nộp hồ sơ xét tốt nghiệp đối với các HVCH đã bảo vệ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17730)
+
+• **21-12-2026**: [Thời khóa biểu có phòng các lớp Học phần 1 Khóa 36/2026 - bắt đầu học 21/12/2026](Default.aspx?tabid=292&newsid=17728)
+
+• **15-12-2026**: [Tổng kết Seminar học thuật Câu lạc bộ Nghiên cứu khoa học Tháng 12 năm 2026](Default.aspx?tabid=292&newsid=17722)
+
+• **15-12-2026**: [[CQ] Thông báo nộp đơn đăng ký thực hiện đề tài tốt nghiệp Khóa 2023- Đợt 2 (bảo vệ tháng 7/2027)](Default.aspx?tabid=292&newsid=17720)
+
+• **14-12-2026**: [Nhìn lại 2 ngày khám phá và thực hành Agentic AI Engineering](Default.aspx?tabid=292&newsid=17719)
+
+• **11-12-2026**: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17717)
+
+• **9-12-2026**: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17713)
 
 ## Student Information
 
