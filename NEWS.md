@@ -1,6 +1,6 @@
 # 🎓 HCMUS News Update
 
-*Last updated: **2026-12-31 at 07:55 +07***
+*Last updated: **2026-12-31 at 14:46 +07***
 
 ---
 
@@ -100,6 +100,8 @@
 
 ## FIT
 
+• **31-12-2026**: [APCS kỷ niệm 20 năm: Tiên phong đổi mới, vươn tới tầm cao mới](Default.aspx?tabid=292&newsid=17736)
+
 • **27-12-2026**: [Khoa Công nghệ thông tin tuyển dụng vị trí Chuyên viên](Default.aspx?tabid=292&newsid=17735)
 
 • **23-12-2026**: [[CQ] Đăng ký nguyện vọng hỗ trợ đề tài tốt nghiệp ( đợt bảo vệ 07 và 08/2027)](Default.aspx?tabid=292&newsid=17732)
@@ -118,9 +120,9 @@
 
 • **11-12-2026**: [Mời tham dự buổi bảo vệ đề tài tốt nghiệp thạc sĩ đợt tháng 12/2026](Default.aspx?tabid=292&newsid=17717)
 
-• **9-12-2026**: [Danh sách tham quan công ty DXC VIETNAM ngày 16/12](Default.aspx?tabid=292&newsid=17713)
-
 ## Student Information
+
+• **31/12/2026**: [Kết quả xét Hoàn tất chương trình – đợt tháng 12/2026](https://hcmus.edu.vn/ket-qua-xet-hoan-tat-chuong-trinh-dot-thang-12-2026/)
 
 • **28/12/2026**: [Thông báo tuyển dụng – Bệnh viện Đại học Y Dược Buôn Ma Thuột](https://hcmus.edu.vn/thong-bao-tuyen-dung-benh-vien-dai-hoc-y-duoc-buon-ma-thuot/)
 
@@ -139,8 +141,6 @@
 • **10/12/2026**: [THÔNG BÁO VV ĐỀ XUẤT NHIỆM VỤ PHÁT TRIỂN CÔNG NGHỆ CHIẾN LƯỢC TẠI THÀNH PHỐ ĐỒNG NAI](https://hcmus.edu.vn/thong-bao-le-trao-giai-thuong-le-van-thoi-2026/)
 
 • **09/12/2026**: [Hướng dẫn áp dụng Quy chế đào tạo đại học năm 2026 đối với sinh viên Khóa 2025 về trước](https://hcmus.edu.vn/huong-dan-ap-dung-quy-che-dao-tao-dai-hoc-nam-2026-doi-voi-sinh-vien-khoa-2025-ve-truoc/)
-
-• **07/12/2026**: [Thông báo nộp đơn xét Hoàn tất chương trình đợt tháng 12 năm 2026](https://hcmus.edu.vn/thong-bao-nop-don-xet-hoan-tat-chuong-trinh-dot-thang-12-nam-2026/)
 
 ## Exam Announcements
 
